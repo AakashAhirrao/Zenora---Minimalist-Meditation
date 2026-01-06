@@ -1,0 +1,7 @@
+{
+  "name": "Zenora - Minimalist Meditation",
+  "description": "A serene meditation companion that generates personalized guided sessions with AI-generated visuals and calm voiceovers using Gemini's TTS technology.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
